@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF Viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="toolbar">
+  <button onclick="setMode('select')">Select</button>
+  <button onclick="setMode('pen')">Pen</button>
+  <input type="color" id="penColor" value="#ff0000">
+  <input type="range" id="penSize" min="1" max="10" value="3">
+  <button onclick="clearCanvas()">Clear</button>
+  <button onclick="saveDrawing()">Save PNG</button>
+  <button onclick="toggleFullscreen()">Fullscreen</button>
+</div>
+<div class="viewer-container">
+  <iframe id="pdfFrame" frameborder="0"></iframe>
+  <canvas id="drawCanvas"></canvas>
+</div>
+<script src="script.js"></script>
+<script>
+initViewer();
+</script>
+</body>
+</html>
